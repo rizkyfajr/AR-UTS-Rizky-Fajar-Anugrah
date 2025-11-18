@@ -1,0 +1,47 @@
+# ========== UNITY ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# generated
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+
+# Unity cache & artifacts
+/[Aa]rtifacts/
+sysinfo.txt
+
+# Collab
+/[Aa]ssets/UnityCollaborate.meta
+/[Aa]ssets/UnityCollaborate/
+
+# Packages
+/[Pp]ackages/com.unity.collab-proxy/
+
+# Build outputs
+*.apk
+*.aab
+*.exe
+*.app
+*.ipa
+
+# OS files
+.DS_Store
+Thumbs.db
